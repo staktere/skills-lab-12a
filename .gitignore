@@ -1,0 +1,29 @@
+# credentials
+.env
+*.key
+secrets/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# large data (>10 MB)
+data/raw/*.csv
+!data/raw/library.csv   # keep the small dataset
+*.zip
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# outputs that regenerate
+output/figures/*.png
+
+
