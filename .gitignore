@@ -22,8 +22,3 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
-
-# outputs that regenerate
-output/figures/*.png
-
-
