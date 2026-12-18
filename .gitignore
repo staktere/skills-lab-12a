@@ -9,7 +9,7 @@ secrets/
 
 # large data (>10 MB)
 data/raw/*.csv
-!data/raw/library.csv   # keep the small dataset
+!data/raw/library.csv
 *.zip
 *.tar.gz
 

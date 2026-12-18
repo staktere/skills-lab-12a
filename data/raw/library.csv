@@ -1,0 +1,135 @@
+serial,work_title,author,published,publisher,language,genre,isbn,pages
+1,wicked: the life and times of the wicked witch of the west,Gregory Maguire,1995,Harper,English,Fantasy,978-0-06-134096-2,538
+2,The Raven Boys,Maggie Steifvater,2012,Scholastic,English,Fantasy,978-0-545-42493-6,409
+3,The Dream Thieves,Maggie Steifvater,2013,Scholastic,English,Fantasy,978-0-545-42495-0,437
+4,"Blue Lily, Lily Blue",Maggie Stiefvater,2014,Scholastic,English,Fantasy,978-0-545-42497-4,391
+5,The Raven King,Maggie Stiefvater,2016,Scholastic,English,Fantasy,978-0-545-42499-8,477
+6,The Essentials of Zen Buddhism,Daisetz T. Suzuki,1962,Bernard Phillips,English,Religion,,544
+7,The Magic World,Edith Nesbit,1912,Macmillan & Co,English,Children's fiction,0-8317-5739-8,280
+8,Literature considered as philosophy: the french example,Everette W. Knight,1562,Collier Books,English,Philosophy,,313
+9,The Collected Poems of Emily Dickinson,Emily Dickinson,2003,Barnes & Nobles Classics,English,Poetry,978-1-59308-050-1,361
+10,jurassic park,michael crichton,1990,Ballantine Books,English,Science Fiction,0-345-37077-5,399
+11,the life-changing magic of tidying up,marie kondo,2014,Ten speed press,English,Housekeeping,978-1-60774-730-7,213
+12,Frankenstein: the 1818 text,Mary Shelley,1818,Penguin Classics,English,Horror,978-0-14-313184-7,257
+13,Ever After High A Wonderlandiful World,Shannon Hale,2014,"Little, Brown",English,Fantasy,978-0-316-37966-3,317
+14,Great Tales of Horror,H.P. Lovecraft,2012,Fall River Press,English,Horror,978-1-4351-4037-0,600
+15,National Audubon Society Field Guide to North American Birds,Miklos D. F. Udvarty,1977,Alfred A Knopf,English,Birdwatching,0-679-42851-8,822
+16,A bear called paddington,michael bond,1958,Dell Publishing,English,Children's fiction,0-440-40483-3,128
+17,Howl's Moving Castle,Diana Wynne Jones,1986,HarperCollins,English,Fantasy,0-06-029881-2,329
+18,Castle In The Air,Diana Wynne Jones,1990,HarperCollins,English,Fantasy,978-0-06-447345-3,298
+19,House of many ways,Diana Wynne Jones,2008,HarperCollins,English,Fantasy,978-0-06-147797-3,404
+20,The Tale of Despereaux,Kate DiCamillo,2003,Candlewick Press,English,Children's literature,978-0-7636-2529-0,267
+21,The Seven Songs of Merlin,T.A. Barron,1997,Ace,English,Fantasy,0-441-00701-5,290
+22,A Wrinkle In Time,Madeline L'Engle,1962,Dell,English,Science Fiction,0-440-99805-0,198
+23,Our Town,Thornton Wilder,1938,HarperPerennial,English,Drama,0-06-051263-6,181
+24,The Fault In Our Stars,John Green,2012,Penguin,English,Romance,978-0-14-242417-9,318
+25,One hundred years of solitude,Gabriel Garcia Marquez,1967,HarperPerennial,English,Latin literature,978-0-06-088328-7,417
+26,"Bless me, ultima",Rudolfo Anaya,1972,Penguin,English,Latin literature,9780143137221,265
+27,Dragon Rider,Cornelia Funke,2000,Scholastic,English,Children's literature,0-439-45695-9,523
+28,Alice's Adventures in Wonderland and Through the Looking-Glass,Lewis Carroll,1998,Penguin,English,Children's literature,978-0-141-19246-8,355
+29,Inkheart,Cornelia Funke,2003,Scholastic,English,Children's literature,978-0-439-70910-1,563
+30,m.y.t.h inc. in action,Robert Asprin,1990,Ace,English,Fantasy,0-441-55282-X,245
+31,Sweet myth-tery of life,robert asprin,1995,Ace,English,Fantasy,0-441-00194-7,226
+32,Myth directions & hit or myth,robert asprin,2002,ace,english,fantasy,978-0-441-00943-5,329
+33,Gunslinger Girl: Omnibus 1,Yu Aida,2002,Media Works,English,Manga,978-1-934876-92-3,539
+34,the life-changing manga of tidying up,marie kondo,2017,Penguin,English,Manga,978-0-399-58053-6,187
+35,Feng Shui Acadami,Haruka Shouji,2009,DrMaster,English,Manga,978-1-59796-191-2,195
+36,kingdom hearts 2,shiro amano,2006,Tokyopop,english,fantasy,978-1-4278-0781-6,205
+37,Noragami: Stray God 1,Adachitoka,2011,Kodansha Comics,English,Manga,978-1-61262-906-3,202
+38,Noragami: Stray God 2,Adachitoka,2011,Kodansha Comics,Englsih,Manga,978-1-61262-907-0,200
+39,The Yellow Wallpaper and other stories,charlotte perkins gilman,1997,Dover,English,Horror,978-0-486-29857-3,70
+40,The Strange Case Of Dr. Jekyll And Mr. Hyde,Robert Louis Stevenson,2004,Dalmatian Press,English,Horror,1-40370-979-3,116
+41,Deus Vitae 1,Takuya Fujima,2004,TokyoPop,English,Manga,1591827698,195
+42,Zen And The Art Of saving the planet,Thich nhat hanh,2022,HarperCollins,English,Religion,978-0-06-295481-7,308
+43,The Hispanic Way,"Judith Noble, Jamie Lacasa",1991,Passport Books,English,Language,0-8442-7389-9,113
+44,Leadership for Dummies,"Marshall Loeb, Stephen Kindel",1999,Wiley Publishing,English,Instructional,0-7645-5176-0,358
+45,The Trial,Franz Kafka,1937,Schocken Books,English,Philosophical fiction,0-8052-0416-4,282
+46,Wuthering Heights,Emily Bronte,1847,Penguin,English,Tragedy,0-14-043418-6,353
+47,The 13th Century 1216-1307,Sir Maurice Powicke,1953,Oxford University Press,English ,History,0-19-285249-3,829
+48,The Call Of The Wild,Jack London,2004,Dalmatian Press,English,Adventure,1-40370-983-1,117
+49,Sense and sensibility,Jane Austen,1811,Oxford University Press,English,Romance,0-19-282761-8,343
+50,Much ado about nothing,William Shakespeare,1600,Washington Square Press,English,Drama,0-7434-8275-1,246
+51,Envelope Poems,Emily Dickinson,2016,Christing Burgin/New Directions,English,Poetry,978-0-8112-2582-3,95
+52,The university of chicago spanish-english english-spanish dictionary,David Pharies,2002,Pocket Books,English/Spanish,Language,0-7434-7013-3,586
+53,Parable of the sower,Octavia E. Butler,1993,Grand Central Publishing,English,sci-fi,978-0-446-67550-5,375
+54,The mini-atlas of cats,"Andrew de prisco, james b. johnson",1995,T.F.H.,English,Reference,0-86622-627-3,448
+55,Soulless,Gail Carriger,2009,Orbit,English,Fantasy,978-0-316-40241-5,373
+56,Etiquette & Espionage,Gail Carriger,2013,Little Brown,English,Steampunk,978-0545794343,307
+57,Graceling,Kristin Cashore,2008,Harcourt Books,English,Fantasy,978-0-15-206396-2,471
+58,School for good and evil,Soman Chainani,2013,HarperCollins,English,Fantasy,978-0-06-210489-2,488
+59,Baudelaire in English,Baudelaire,1997,Penguin,English,Poetry,0-14-044644-3,276
+60,Floriography,Jessica Roux,2020,Andrews McMeel Publishing,English,Reference,978-1-5258-5814-8,213
+61,Goodnight Moon,Margaret Wise Brown,1947,HarperCollins,English,Children's literature,978-0-694-00361-7,30
+62,Dune,Frank Herbert,1965,ACE,English,Sci-fi,0-441-17271-7,535
+63,Good Omens,Neil Gaiman,1990,HarperCollins,English,Fantasy,978-0-06-085398-3,491
+64,The Master Builder & other plays,Henrik Ibsen,2014,Penguin,English,Drama,978-0-141-19459-2,312
+65,Transformers Exiles,Alex Irvine,2011,Del Rey,English,Science Fiction,978-0-345-51986-3,375
+66,Nancy Drew Mystery Stories: The Ringmaster's Secret,Carolyn Keene,1953,Grosset & Dunlap,English,Mystery,,214
+67,Nancy Drew Mystery Stories: The Password To Larkspur Lane,Carolyn Keene,1933,Grosset & Dunlap,English,Mystery,,220
+68,World's Oxford Classics: Candide And Other Stories (A new translation by Roger Pearson),Voltaire,1990,Oxford University Press,English,Philosophical Fiction,0-19-281730-2,329
+69,Wolfpack,Abby Wambach,2019,Celadon Books,English,Self-Help,978-1-250-21770-7,92
+70,A Tree Grows In Brooklyn,Betty Smith,1943,HarperCollins,English,Coming Of Age,0-06-073626-7,493
+71,The Three Pillars Of Zen,Philip Kapleau,1965,Anchor Books,English,Religion,0-385-26093-8,441
+72,Collective Rage: A Play In 5 Betties; [...],Jen Silverman,2018,Concord Theatricals,English,Drama,978-0-573-70542,78
+73,The Heart Of The Buddha-Dharma,Kenryu T. Tsuji,2003,Ekoji Buddhist Temple and Numata Center for Buddhist Translation and Research,English,Religion,1-886439-22-2,77
+74,"Oxford World's Classics: Antigone, Oedipus the King and Electra",Sophocles,1962,Oxford University Press,English,Drama,978-0-19-953717-4,178
+75,Siddhartha,Hermann Hesse,1922,Barnes & Noble,English,Religious Fiction,1-59308-379-3,140
+76,Ghosts of Vesuvius,Charles Pellegrino,2004,HarperCollins,English,History,0-380-97310-3,461
+77,The Mayfair Chronicles: The Witching Hour,Anne Rice,1990,Ballantine Books,English,Horror,0-345-38446-6,1038
+78,The Vampire Lestat,Anne Rice,1985,Ballantine Books,English,Horror,978-0-345-31386-7,550
+79,A Guide To Bird Watching,Joseph J. Hickey,1943,Oxford University Press,English,Reference,,295
+80,The Counterfeiters,Andre Gide,1927,Random House,English,Philosophical Fiction,,467
+81,Lord Of The Flies,William Golding,1954,Penguin Books,English,Dystopian Fiction,978-0-399-50148-7,208
+82,The House On Mango Street,Sandra Cisneros,1984,Vintage Books,English,Latin Literature,0-679-73477-5,110
+83,Foucault For Beginners,Lydia Alix Fillingham,1993,Writers And Readers Publishing,English,Philosophy,0-86316-160-X,156
+84,StrengthsQuest,"Donald O. Clifton, PH.D. and Edward ""Chip"" Anderson, PH.D., with Laurie A. Schreiner, PH.D.",2002,Gallup Press,English,Self-Help,1-59562-011-7,312
+85,The Lost Years Of Merlin: The Mirror Of Merlin,T.A. Barron,1999,Philomel Books,English,Fantasy,0-399-23455-1,245
+86,The Woman In Me,Britney Spears,2023,Gallery Books,English,Memoir,978-1-6680-0904-8,277
+87,100 Wicked Little Witch Stories,"Dziemianowicz, Weinberg, & Greenberg",1995,Barnes & Noble,English,Horror,1-56619-762-7,610
+88,Aesop's Fables,Aesop,1968,Doubleday,English,Children's Literature,,215
+89,"The Norton Anthology English Literature, Tenth Edition, The Twentieth And Twenty-First Centuries",Jahan Ramazani,2018,W.W. Norton & Company,English,English Literature,978-0-393-60307-1,1324
+90,The Mabinogion,Lady Charlotte Guest,1877,John Jones Cardiff LTD.,English,Mythology,0 902375 34 2,504
+91,Algospeak: How Social Media Is Transforming the Future of Language,Adam Aleksic,2025,Borzoi,English,Linguistics,9780593804070,246
+92,"The Norton Anthology English Literature, Tenth Edition, The Victorian Age",Catherine Robson,2018,W.W. Norton & Company,English,English Literature,978-0-393-60306-4,1028
+93,"The Norton Anthology English Literature, Tenth Edition, The Romantic Period",Deidre Shauna Lynch,2018,W.W. Norton & Company,English,English Literature,978-0-393-60305-7,1120
+94,The Coelura,Anne McCaffrey,1983,TOR,English,Fantasy,0-312-93042-9,156
+95,The Dhammapada,Eknath Easwaran,1987,Nilgiri Press,English,Religion,1-58638-020-6,275
+96,The Last Unicorn,Peter S. Beagle,1968,Berkley,English,Fantasy,978-0-451-45052-4,292
+97,The Autobiography of Malcom X,Malcom X,1964,Ballantine Books,English,Memoir,0-345-35068-5,466
+98,An Introduction to Gaelic Polytheism,Marissa Hegarty,2022,FithFath Publishing,English,Religion,9798439824236,310
+99,Saining for Gaelic Polytheists,Marissa Hegarty,2022,FithFath Publishing,English,Religion,9798843369699,419
+100,Paying the Rent to Manannan and Other Festivals,Marissa Hegarty,2025,FithFath Publishing,English,Religion,9798281414616,508
+101,The Theory and Practice of Communism,R.N. Carew Hunt,1950,Penguin,English,Economics,,315
+102,Reminiscences of the cuban revolutionary war,che guevara,1968,Penguin,English,history,,272
+103,The Bolivian Diary,Che Guevara,2006,Ocean Press,English,Diary,978-1-920888-33-6,307
+104,Dr. Faustus,Christopher Marlowe,1911,Dover Publications,English,Drama,0-486-28208-2,56
+105,Joy of Cooking,"Irma S. Rombauer, Marion Rombauer Becker",1975,Bobbs-Merrill Company,English,Cooking,0-672-51831-7,915
+106,How to interpret literature,Robert Dale Parker,2008,Oxford university press,English,Reference,978-0-19-933116-1,400
+107,Orientalism,Edward Said,1979,Vintage Books,English,Politics,0-394-74067-X,393
+108,From victory to defeat,Pao-yu ching,2019,Foreign languages press,English,History,978-2-491182-01-4,121
+109,The lord of the rings,J.R.R. Tolkien,1991,HarperCollins,English,Fantasy,0-7394-0825-9,1137
+110,Italian Folktales,Italo Calvino,1980,Pantheon,English,Folklore,0-394-74909-X,763
+111,The Chronicles of Narnia,C.S. Lewis,1956,HarperCollins,English,Fantasy,978-0-06-076545-3,767
+112,"The Will To Change: Men, Masculinity, and Love",Bell Hooks,2005,Washington Square Press,English,Politics,978-0-7434-5608-1,188
+113,Loki: Agent of Asgard (The Complete Collection),Al Ewing With Jason Aaron,2014,Marvel Comics,English,Comic,978-1-302-93131-5,504
+114,William Shakespeare: The Complete Works,William Shakespeare,1994,Barnes & Noble,English,Drama,0-76070-332-9,1263
+115,House Of Leaves,Mark Z. Danielewski,2000,Pantheon Books,English,Horror,0-375-70376-4,709
+116,Ulysses,James Joyce,1934,Random House,English,Modernism,0-394-55373-X,650
+117,Diabetes & Heart Healthy Cookbook,,2004,"American Heart Association, American Diabetes Association",English,Cookbook,1-58040-180-5,220
+118,Darkness Origins: Volume 1,"Garth Ennis, Marc Silvestri, and David Wohl",2010,Top Cow Productions,English,Comic,978-1-60706-097-0,176
+119,Watchmen,Alan Moore And Dave Gibbons,1986,DC Comics,English,Comic,978-1-4012-4525-2,416
+120,V For Vendetta,"Alan Moore And Dvid Lloyd, With Steve Whitaker And Siobhan Dodds",1982,DC Comics,English,Comic,978-1-77951-119-5,296
+121,Henchgirl,Kristen Gudsnuk,2017,Dark Horse Books,English,Comic,978-1-50670-144-8,320
+122,The Book Of Appetizers,June Budgen,1986,HPBooks,English,Cookbook,0-89586-482-7,128
+123,English From The Roots Up: Volume I,Joegil Lundquist,1989,Literacy Unlimited,English,Language,0-9643210-3-3,107
+124,Gourmet's Holidays And Celebrations,,1992,Conde Nast Books,English,Cookbook,0-679-41767-2,215
+125,Betty Crocker's Easy Oven Meals,,1974,Western Publishing Company,English,Cookbook,,76
+126,The Gaza Kitchen,"Laila El-Haddad, Maggie Schmidtt",2016,Just World Books,English,Cooking,978-1-68257-008-1,352
+127,The Ultimate Crock Pot Cookbook for beginners,Milton E. Armstrong,2023,,English,Cooking,9798397358866,81
+128,Cannon Ball,Kelley Wroten,2019,Uncivilized Books,English,Comic,978-1-941250-33-4,264
+129,Hellblazer: Rise and fall,"Tom Taylor, Darick Robertson, Diego Rodriguez",2019,DC Black Label,English,Comic,978-1-77951-521-6,152
+130,Drawing portraits for the absolute beginner,"Mark Willenbrink, Mary Willenbrink",2012,North Light Books,English,Reference,1-4403-1144-7,127
+131,Sketching people,Lynne Chapman,2016,Quarto,English,Reference,978-1-4380-0726-7,128
+132,A guide to drawing,Daniel M Medelowitz,2003,Thomson Wadsworth,English,Reference,0-534-62496-0,174
+133,Sketching people,jeff mellem,2009,North Light Books,English,Reference,978-1-60061-150-6,127
+134,The Art of Howl's Moving Castle,Hiyao Miyazaki,2004,VIZ Media,English,Reference,978-1-4215-0049-2,252
